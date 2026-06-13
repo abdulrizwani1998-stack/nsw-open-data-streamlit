@@ -1,0 +1,15 @@
+{
+  "rows": 4632,
+  "regions": 8,
+  "date_min": "1978-02-01",
+  "date_max": "2026-04-01",
+  "nsw_unemployment_pct": 4.5,
+  "benchmark_unemployment_pct": 4.67,
+  "benchmark_label": "Average across states & territories",
+  "nsw_vs_benchmark_pp": -0.17,
+  "nsw_change_since_start_pp": -3.11,
+  "highest_other_state": "Northern Territory",
+  "highest_other_rate_pct": 5.18,
+  "lowest_other_state": "Western Australia",
+  "lowest_other_rate_pct": 4.31
+}
